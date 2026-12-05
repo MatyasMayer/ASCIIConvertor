@@ -1,5 +1,11 @@
 # ASCIIConvertor
 
+<p align="center">
+  <img src="docs/banner.png" alt="ASCII Converter banner made of ASCII characters" width="100%">
+</p>
+
+<p align="center"><sub>The banner above is real output of this tool, colored afterwards.</sub></p>
+
 A Scala 3 command-line tool that turns images into ASCII art. It is written as an exercise in object-oriented design: small classes, each with one job, connected through narrow interfaces, so that new formats, filters or outputs can be added without changing existing code.
 
 ## Features
